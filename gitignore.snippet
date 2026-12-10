@@ -1,0 +1,12 @@
+# 评测产物不入库（体积大）：视频、模型权重、缓存
+outputs/eval/**/videos/
+*.mp4
+*.gif
+!docs/media/*.mp4
+*.safetensors
+*.pt
+__pycache__/
+*.pyc
+
+# 如果只想保留汇总结果，可放开下面这行（把 eval_info.json 留在库里便于复核）
+# !outputs/eval/**/eval_info.json
